@@ -1,0 +1,1 @@
+Métodos com retorno são importantes porque permitem usar o resultado depois, fazer cálculos e reaproveitar valores no sistema.
